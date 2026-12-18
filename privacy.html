@@ -27,6 +27,7 @@
   <div><dt>Photos</dt><dd>Photos you take or choose of cars, papers and bills. Location details are removed before they are saved.</dd><dd>To keep with the car and share with buyers when you choose to.</dd></div>
   <div><dt>Sellers and buyers</dt><dd>Names, phone numbers, offers, and the last 4 digits of a seller's ID, if you enter them.</dd><dd>So you can contact them and show who sold you the car.</dd></div>
   <div><dt>Tasks</dt><dd>What needs doing, by when, and who it is for.</dd><dd>To remind your team.</dd></div>
+  <div><dt>Your plan</dt><dd>Which plan the business has, when it ends, and the code Google Play gives each subscription. We never see your card, UPI or bank details.</dd><dd>To know what has been paid for.</dd></div>
 </dl>
 <p>The app doesn't ask for your location, contacts, call records or bank details. Please don't save full Aadhaar numbers or photos of Aadhaar cards in it.</p>
 
@@ -43,6 +44,8 @@
 <p>Everyone in your business can see all its cars, bills, photos and tasks. Names and phone numbers of sellers and buyers are shown only to admins and the person looking after that car. Other businesses can't see anything of yours.</p>
 <h3>Google</h3>
 <p>We use Google Firebase to run the app, so Google stores your data for us. It also receives technical details such as your IP address, to keep sign-in safe, and Google Play checks that requests come from the real app, so others can't reach your data with a copied version. The tools that read plates and cut out cars send Google information about your phone model, the app version and how well they work. They don't send your photos. Google explains this in its <a href="https://firebase.google.com/support/privacy">Firebase privacy page</a> and <a href="https://developers.google.com/ml-kit/terms">ML Kit terms</a>.</p>
+<h3>Google Play and Cloudflare</h3>
+<p>If you subscribe, Google Play takes the payment. To check it, the app sends your sign-in, your business's ID and the subscription's code through a small service we run on Cloudflare. Your cars, bills and photos are never sent there.</p>
 <h3>People you share with</h3>
 <p>When you share a car, a spreadsheet or a settlement, it goes to the app and person you choose. After that, we don't control it.</p>
 <p>A backup file is saved only where you choose, such as your phone or your Google Drive. We never receive it. It holds your business's records, including buyers' and sellers' phone numbers, so keep it private.</p>
@@ -56,7 +59,7 @@
 
 <h2 id="keeping">How long we keep it</h2>
 <p>We keep your records for as long as your account exists. When you delete something in the app, it is removed from our database. An archived car is kept until you choose "Delete for good".</p>
-<p>When a business owner deletes their account, the whole business is erased. When a partner deletes theirs, they leave, and the cars and bills they added stay with the business, along with their name on those records. Google can take up to 180 days to remove deleted sign-in details from its backups.</p>
+<p>When a business owner deletes their account, the whole business is erased. The code of a subscription is removed soon after it ends or the business is deleted. When a partner deletes theirs, they leave, and the cars and bills they added stay with the business, along with their name on those records. Google can take up to 180 days to remove deleted sign-in details from its backups.</p>
 <p><a href="delete-account.html">How to delete your account</a></p>
 
 <h2>Your choices and rights</h2>
